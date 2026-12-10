@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KI SANG JAE | GRAPHIC & MOTION PORTFOLIO</title>
+  <link rel="icon" href="assets/images/favicon/ico/favicon.ico" />
+  <link rel="stylesheet" href="assets/css/cyber-portfolio.css" />
+</head>
+<body>
+
+  <!-- DYNAMIC SCROLL CYBERPUNK DYSTOPIAN BACKGROUNDS -->
+  <div class="cyber-bg-stage" aria-hidden="true">
+    <div id="cyber-bg-a" class="cyber-bg-layer active"></div>
+    <div id="cyber-bg-b" class="cyber-bg-layer"></div>
+    <div class="cyber-bg-scrim"></div>
+  </div>
+
+  <!-- STICKY HUD NAVIGATION (Only Logo on Left, Starts at VIDEO PAGE) -->
+  <header class="hud-nav">
+    <div class="hud-nav-inner">
+      <a class="hud-logo" href="#hero">
+        <img src="assets/images/logo/png/logo.png" alt="Logo" />
+      </a>
+      <button id="nav-toggle" class="nav-toggle">MENU</button>
+      <ul id="hud-links" class="hud-links">
+        <li><a href="#video">VIDEO PAGE</a></li>
+        <li><a href="#detail">DETAIL PAGE</a></li>
+        <li><a href="#h-banner">HORIZONTAL BANNER</a></li>
+        <li><a href="#event">EVENT/POPUP</a></li>
+        <li><a href="#v-banner">MOBILE BANNER</a></li>
+        <li><a href="#illustrator">ILLUSTRATOR</a></li>
+        <li><a href="#landing">LANDING PAGE</a></li>
+        <li><a href="#about">ABOUT ME</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION (System Boot + 1s Delay Top-to-Bottom Dimensional Rift Left Text + Billboard Reflection & Rain) -->
+  <section id="hero" class="hero-section">
+    <div class="hero-live-stage" id="hero-live-stage" aria-hidden="true">
+      <!-- Steady Base Cyberpunk City Layer -->
+      <div class="hero-layer hero-layer-base"></div>
+      <!-- Billboard-Only Neon Glow Layer -->
+      <div class="hero-layer hero-layer-neon"></div>
+      <!-- Billboard-Only Colored Glass/Neon Reflection Sheen Sweep Layer -->
+      <div class="hero-layer hero-layer-mirror"></div>
+      <!-- Diagonal Cyberpunk Rain Canvas -->
+      <canvas id="hero-fx-canvas"></canvas>
+    </div>
+
+    <!-- Responsive Left HUD: Appears 1s after system boot, line-by-line top-to-bottom via dimensional rift -->
+    <div class="hero-left-hud" id="hero-left-hud">
+      <p class="rift-line hero-kicker" style="--rift-delay: 1.0s;">창의적인 두뇌와 상상력이 풍부한 디자이너</p>
+      <h1 class="rift-line hero-title" style="--rift-delay: 1.25s;">PORTFOLIO</h1>
+      <p class="rift-line hero-subtitle" style="--rift-delay: 1.5s;">KI SANG JAE GRAPHIC DESIGN</p>
+
+      <div class="rift-line hero-group" style="--rift-delay: 1.8s;">
+        <div class="hero-group-label">KEYWORDS</div>
+        <div class="hero-keyword-list">
+          <span class="hero-pill kw-imagination neon-hover">#상상력</span>
+          <span class="hero-pill kw-completeness neon-hover">#완성도</span>
+          <span class="hero-pill kw-detail neon-hover">#디테일</span>
+          <span class="hero-pill kw-creativity neon-hover">#창의력</span>
+          <span class="hero-pill kw-adaptability neon-hover">#대응력</span>
+          <span class="hero-pill kw-focus neon-hover">#집중형</span>
+        </div>
+      </div>
+
+      <div class="rift-line hero-group" style="--rift-delay: 2.1s;">
+        <div class="hero-group-label">SKILLS</div>
+        <div class="hero-skill-row">
+          <span class="hero-skill-badge skill-ai neon-hover">Ai</span>
+          <span class="hero-skill-badge skill-ps neon-hover">Ps</span>
+          <span class="hero-skill-badge skill-pr neon-hover">Pr</span>
+          <span class="hero-skill-badge skill-ae neon-hover">Ae</span>
+          <span class="hero-skill-badge skill-xd neon-hover">Xd</span>
+        </div>
+        <div class="hero-skill-row">
+          <span class="hero-skill-badge skill-ai-tool neon-hover">VS</span>
+          <span class="hero-skill-badge skill-ai-tool neon-hover">GPT</span>
+          <span class="hero-skill-badge skill-ai-tool neon-hover">GEM</span>
+          <span class="hero-skill-badge skill-ai-tool neon-hover">RWF</span>
+          <span class="hero-skill-badge skill-ai-tool neon-hover">Fi</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#video" class="hero-scroll-btn">SCROLL TO EXPLORE ↓</a>
+  </section>
+
+  <!-- 2. VIDEO PAGE -->
+  <section id="video" class="cyber-section">
+    <div class="section-wrap wide-1840">
+      <div class="sec-head">
+        <div class="sec-tag">01 // MOTION &amp; VIDEO SHOWCASE</div><br />
+        <div class="headline-pill"><h2>VIDEO PAGE</h2></div>
+        <p class="sec-sub">기획부터 편집, AI 워크플로우까지 직접 제작한 영상 포트폴리오입니다. 하단 12개의 컷을 누르면 크게 재생됩니다.</p>
+      </div>
+
+      <div class="video-tabs">
+        <button class="video-tab-btn active" onclick="renderVideo(0)">01. CHRISnDAVE</button>
+        <button class="video-tab-btn" onclick="renderVideo(1)">02. Orbit</button>
+        <button class="video-tab-btn" onclick="renderVideo(2)">03. Pip</button>
+        <button class="video-tab-btn" onclick="renderVideo(3)">04. Tble</button>
+      </div>
+
+      <div class="video-bento-top">
+        <div class="video-side-col">
+          <div class="hud-card hud-card-top neon-hover">
+            <div class="video-info-top">
+              <h3 id="video-title" class="video-title">CHRISnDAVE</h3>
+              <p id="video-desc" class="video-desc"></p>
+            </div>
+            <div class="meta-list video-meta-bottom">
+              <div class="meta-row"><span class="meta-label">종류</span><span id="meta-type" class="meta-val"></span></div>
+              <div class="meta-row"><span class="meta-label">기여도</span><span id="meta-role" class="meta-val"></span></div>
+              <div class="meta-row"><span class="meta-label">제작기간</span><span id="meta-duration" class="meta-val"></span></div>
+              <div class="meta-row"><span class="meta-label">사용 프로그램</span><div id="meta-tools" class="tool-chips"></div></div>
+            </div>
+          </div>
+
+          <div class="hud-card hud-card-stills neon-hover">
+            <div id="stillcut-grid" class="stillcut-grid"></div>
+          </div>
+        </div>
+
+        <div class="video-player-stage">
+          <button type="button" class="video-nav-arrow prev" aria-label="이전 영상" onclick="stepVideo(-1)">&#8249;</button>
+          <div class="video-player-box">
+            <video id="video-local-player" controls playsinline preload="metadata" style="display:none; width:100%; height:100%; object-fit:contain; background:#05070c;"></video>
+            <iframe id="video-iframe" src="" title="Video Player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <div id="video-local-fallback" class="video-local-fallback">
+              <p>로컬 파일(file://) 환경에서는 외부 영상 임베드가 제한될 수 있습니다. 아래 버튼으로 영상을 열거나 로컬 서버로 실행해 주세요.</p>
+              <a id="video-external-link" href="https://youtube.com/shorts/JU_zORC-Aps?feature=share" target="_blank" rel="noopener noreferrer">YouTube에서 바로 보기 &#8599;</a>
+            </div>
+          </div>
+          <button type="button" class="video-nav-arrow next" aria-label="다음 영상" onclick="stepVideo(1)">&#8250;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. DETAIL PAGE (Uncropped) -->
+  <section id="detail" class="cyber-section">
+    <div class="section-wrap">
+      <div class="sec-head">
+        <div class="sec-tag">02 // E-COMMERCE DESIGN</div><br />
+        <div class="headline-pill"><h2>DETAIL PAGE</h2></div>
+        <p class="sec-sub">포토샵을 활용해 상품 정보를 시각적으로 구성한 상세페이지입니다. 클릭하면 현재 화면에서 확대됩니다.</p>
+      </div>
+      <div class="cyber-grid-3">
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/detail/jpg/detailpage4.jpg', '쥬라기치킨 상세페이지', '시각적 강렬함과 메뉴 구성을 강조한 식품 상세페이지')">
+          <img src="assets/images/detail/jpg/mainpage4.jpg" alt="쥬라기치킨" />
+          <div class="work-overlay"><div class="work-overlay-title">쥬라기치킨</div><div class="work-overlay-sub">CLICK TO VIEW FULL PAGE</div></div>
+        </div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/detail/jpg/detailpage6.jpg', 'OLIVE 상세페이지', '클린 톤앤매너와 성분 정보를 정리한 뷰티/라이프 상세페이지')">
+          <img src="assets/images/detail/jpg/mainpage6.jpg" alt="olive" />
+          <div class="work-overlay"><div class="work-overlay-title">OLIVE</div><div class="work-overlay-sub">CLICK TO VIEW FULL PAGE</div></div>
+        </div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/detail/jpg/detailpage3.jpg', '닭 한마리 상세페이지', '풍성한 식감과 조리 포인트를 살린 푸드 상세페이지')">
+          <img src="assets/images/detail/jpg/mainpage3.jpg" alt="닭 한마리" />
+          <div class="work-overlay"><div class="work-overlay-title">닭 한마리</div><div class="work-overlay-sub">CLICK TO VIEW FULL PAGE</div></div>
+        </div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/detail/jpg/detailpage1.jpg', '스타벅스 상세페이지', '브랜드 감도와 프로모션 구성을 반영한 상세페이지')">
+          <img src="assets/images/detail/jpg/mainpage1.jpg" alt="스타벅스" />
+          <div class="work-overlay"><div class="work-overlay-title">스타벅스</div><div class="work-overlay-sub">CLICK TO VIEW FULL PAGE</div></div>
+        </div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/detail/jpg/detailpage5.jpg', '크리스마스 이벤트 상세페이지', '시즌 무드를 살린 프로모션 상세페이지')">
+          <img src="assets/images/detail/jpg/mainpage5.jpg" alt="크리스마스 이벤트" />
+          <div class="work-overlay"><div class="work-overlay-title">크리스마스 이벤트</div><div class="work-overlay-sub">CLICK TO VIEW FULL PAGE</div></div>
+        </div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/detail/jpg/detailpage2.jpg', '아선재 떡갈비 상세페이지', '전통 식재료의 고급스러움을 강조한 상세페이지')">
+          <img src="assets/images/detail/jpg/mainpage2.jpg" alt="아선재 떡갈비" />
+          <div class="work-overlay"><div class="work-overlay-title">아선재 떡갈비</div><div class="work-overlay-sub">CLICK TO VIEW FULL PAGE</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. EVENT / POPUP (Uncropped) -->
+  <section id="h-banner" class="cyber-section">
+    <div class="section-wrap">
+      <div class="sec-head">
+        <div class="sec-tag">04 // WEB HERO &amp; STRIP BANNERS</div><br />
+        <div class="headline-pill"><h2>HORIZONTAL BANNER</h2></div>
+        <p class="sec-sub">웹사이트 상단이나 본문 사이에 배치되는 가로형 이벤트 페이지 및 광고 디자인입니다.</p>
+      </div>
+      <div class="hbanner-grid">
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/h_banner/jpg/banner11-2.jpg', '생활용품 &amp; 유아용품 모음전')"><img src="assets/images/h_banner/jpg/banner11-1.jpg" alt="생활용품&amp;유아용품 모음전" /><div class="work-overlay"><div class="work-overlay-title">생활용품&amp;유아용품 모음전</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/h_banner/jpg/banner7-2.jpg', '여름은 핫하게 피부는 쿨하게')"><img src="assets/images/h_banner/jpg/banner7-1.jpg" alt="여름은 핫하게 피부는 쿨하게" /><div class="work-overlay"><div class="work-overlay-title">여름은 핫하게 피부는 쿨하게</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/h_banner/jpg/banner14-2.jpg', '최신상 히트쇼')"><img src="assets/images/h_banner/jpg/banner14-1.jpg" alt="최신상 히트쇼" /><div class="work-overlay"><div class="work-overlay-title">최신상 히트쇼</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/h_banner/jpg/banner9-2.jpg', '제로슬립매트')"><img src="assets/images/h_banner/jpg/banner9-1.jpg" alt="제로슬립매트" /><div class="work-overlay"><div class="work-overlay-title">제로슬립매트</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/h_banner/jpg/banner15-2.jpg', 'MD\'s Pick')"><img src="assets/images/h_banner/jpg/banner15-1.jpg" alt="MD's" /><div class="work-overlay"><div class="work-overlay-title">MD's</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/h_banner/jpg/banner4-2.jpg', '피앤지 프로모션')"><img src="assets/images/h_banner/jpg/banner4-1.jpg" alt="피앤지" /><div class="work-overlay"><div class="work-overlay-title">피앤지</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/h_banner/jpg/banner10-2.jpg', '지금 해바!')"><img src="assets/images/h_banner/jpg/banner10-1.jpg" alt="지금 해바!" /><div class="work-overlay"><div class="work-overlay-title">지금 해바!</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/h_banner/jpg/banner12-2.jpg', 'BRAND')"><img src="assets/images/h_banner/jpg/banner12-1.jpg" alt="BRAND" /><div class="work-overlay"><div class="work-overlay-title">BRAND</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/h_banner/jpg/banner16-2.jpg', '반값 할인')"><img src="assets/images/h_banner/jpg/banner16-1.jpg" alt="반값 할인" /><div class="work-overlay"><div class="work-overlay-title">반값 할인</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/h_banner/jpg/banner17-2.jpg', '막다운')"><img src="assets/images/h_banner/jpg/banner17-1.jpg" alt="막다운" /><div class="work-overlay"><div class="work-overlay-title">막다운</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. HORIZONTAL BANNER (Uncropped) -->
+  <section id="event" class="cyber-section">
+    <div class="section-wrap">
+      <div class="sec-head">
+        <div class="sec-tag">03 // PROMOTION &amp; AD GRAPHICS</div><br />
+        <div class="headline-pill"><h2>EVENT/POPUP</h2></div>
+        <p class="sec-sub">포토샵을 활용하여 제작한 팝업창, 이벤트창, 광고 디자인 작업물입니다.</p>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="typography">TYPOGRAPHY</button>
+        <button class="filter-btn" data-filter="shape">SHAPE</button>
+        <button class="filter-btn" data-filter="mask">MASK</button>
+        <button class="filter-btn" data-filter="brush">BRUSH</button>
+        <button class="filter-btn" data-filter="pattern">PATTERN</button>
+      </div>
+      <div id="event-grid" class="cyber-grid-5">
+        <div class="work-card neon-hover" data-cat="shape" onclick="openImageModal('assets/images/event/jpg/torriden_2.jpg', '넾다세일')"><img src="assets/images/event/jpg/torriden.jpg" alt="넾다세일" /><div class="work-overlay"><div class="work-overlay-title">넾다세일</div></div></div>
+        <div class="work-card neon-hover" data-cat="pattern shape" onclick="openImageModal('assets/images/event/jpg/dounut_2.jpg', '월간구독')"><img src="assets/images/event/jpg/dounut.jpg" alt="월간구독" /><div class="work-overlay"><div class="work-overlay-title">월간구독</div></div></div>
+        <div class="work-card neon-hover" data-cat="shape pattern" onclick="openImageModal('assets/images/event/jpg/shake_2.jpg', '140봉지 쏜-다')"><img src="assets/images/event/jpg/shake.jpg" alt="140봉지 쏜-다" /><div class="work-overlay"><div class="work-overlay-title">140봉지 쏜-다</div></div></div>
+        <div class="work-card neon-hover" data-cat="shape brush" onclick="openImageModal('assets/images/event/jpg/mac_2.jpg', '카카오톡 채널쿠폰')"><img src="assets/images/event/jpg/mac.jpg" alt="카카오톡 채널쿠폰" /><div class="work-overlay"><div class="work-overlay-title">카카오톡 채널쿠폰</div></div></div>
+        <div class="work-card neon-hover" data-cat="brush mask" onclick="openImageModal('assets/images/event/jpg/N_Pay2.jpg', '돈쭐날 확률 업')"><img src="assets/images/event/jpg/N_Pay.jpg" alt="돈쭐날 확률 업" /><div class="work-overlay"><div class="work-overlay-title">돈쭐날 확률 업</div></div></div>
+        <div class="work-card neon-hover" data-cat="shape mask" onclick="openImageModal('assets/images/event/jpg/protein_bar2.jpg', '단짠단짠 프로틴바')"><img src="assets/images/event/jpg/protein_bar.jpg" alt="단짠단짠" /><div class="work-overlay"><div class="work-overlay-title">단짠단짠</div></div></div>
+        <div class="work-card neon-hover" data-cat="mask brush" onclick="openImageModal('assets/images/event/jpg/big_sale2.jpg', '빅 세일')"><img src="assets/images/event/jpg/big_sale.jpg" alt="빅 세일" /><div class="work-overlay"><div class="work-overlay-title">빅 세일</div></div></div>
+        <div class="work-card neon-hover" data-cat="brush mask shape" onclick="openImageModal('assets/images/event/jpg/diet_2.jpg', '내 몸에 채우는')"><img src="assets/images/event/jpg/diet copy.jpg" alt="내 몸에 채우는" /><div class="work-overlay"><div class="work-overlay-title">내 몸에 채우는</div></div></div>
+        <div class="work-card neon-hover" data-cat="typography shape" onclick="openImageModal('assets/images/event/jpg/blanket_2.jpg', '아이르 포근포근')"><img src="assets/images/event/jpg/blanket_1.jpg" alt="아이르 포근포근" /><div class="work-overlay"><div class="work-overlay-title">아이르 포근포근</div></div></div>
+        <div class="work-card neon-hover" data-cat="pattern brush" onclick="openImageModal('assets/images/event/jpg/iso_2.jpg', '아이소 프로모션')"><img src="assets/images/event/jpg/iso_copy.jpg" alt="아이소" /><div class="work-overlay"><div class="work-overlay-title">아이소</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. VERTICAL MOBILE BANNER (Uncropped) -->
+  <section id="v-banner" class="cyber-section">
+    <div class="section-wrap">
+      <div class="sec-head">
+        <div class="sec-tag">05 // MOBILE-FIRST AD BANNERS</div><br />
+        <div class="headline-pill"><h2>VERTICAL MOBILE BANNER</h2></div>
+        <p class="sec-sub">스마트폰 화면 비율에 맞춰 모바일 환경에서 시선을 사로잡고 클릭을 유도하는 세로형 배너입니다.</p>
+      </div>
+      <div class="cyber-grid-4">
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/v_banner/jpg/mobail6-2.jpg', '여름맞이 사은대행사')"><img src="assets/images/v_banner/jpg/mobile6-1.jpg" alt="여름맞이 사은대행사" /><div class="work-overlay"><div class="work-overlay-title">여름맞이 사은대행사</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/v_banner/jpg/mobail5-2.jpg', '지역화폐 사용가능')"><img src="assets/images/v_banner/jpg/mobile5-1.jpg" alt="지역화폐 사용가능" /><div class="work-overlay"><div class="work-overlay-title">지역화폐 사용가능</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/v_banner/jpg/mobail8-2.jpg', '세일해봄 쿠폰증정중')"><img src="assets/images/v_banner/jpg/mobile8-1.jpg" alt="세일해봄 쿠폰증정중" /><div class="work-overlay"><div class="work-overlay-title">세일해봄 쿠폰증정중</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/v_banner/jpg/mobail2-2.jpg', 'Boarding Pass')"><img src="assets/images/v_banner/jpg/mobile2-1.jpg" alt="Boarding Pass" /><div class="work-overlay"><div class="work-overlay-title">Boarding Pass</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/v_banner/jpg/mobail4-2 copy.jpg', '봄이다 쇼핑하자')"><img src="assets/images/v_banner/jpg/mobile4-1 copy.jpg" alt="봄이다 쇼핑하자" /><div class="work-overlay"><div class="work-overlay-title">봄이다 쇼핑하자</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/v_banner/jpg/mobail3-2 copy.jpg', '한복대여')"><img src="assets/images/v_banner/jpg/mobile3-1 copy.jpg" alt="한복대여" /><div class="work-overlay"><div class="work-overlay-title">한복대여</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/v_banner/jpg/mobail1-2.jpg', 'CLUP 다이어트')"><img src="assets/images/v_banner/jpg/mobile1-1.jpg" alt="CLUP 다이어트" /><div class="work-overlay"><div class="work-overlay-title">CLUP 다이어트</div></div></div>
+        <div class="work-card neon-hover" onclick="openImageModal('assets/images/v_banner/jpg/mobail7-2.jpg', 'JAZZ MAKES ME SMOOTH')"><img src="assets/images/v_banner/jpg/mobile7-1.jpg" alt="JAZZ MAKES ME SMOOTH" /><div class="work-overlay"><div class="work-overlay-title">JAZZ MAKES ME SMOOTH</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. ILLUSTRATOR (3D Orbit + Flip Rotation Showcase) -->
+  <section id="illustrator" class="cyber-section">
+    <div class="section-wrap">
+      <div class="sec-head">
+        <div class="sec-tag">06 // VECTOR &amp; CHARACTER ART</div><br />
+        <div class="headline-pill"><h2>ILLUSTRATOR</h2></div>
+        <p class="sec-sub">일러스트레이터를 활용한 캐릭터·이모티콘·로고 및 도트형 디지털 디자인 작업물입니다.</p>
+      </div>
+      <div class="showcase-hero-card neon-hover">
+        <div class="flip-stage" onclick="toggleFlip('flip-illust')">
+          <div id="flip-illust" class="flip-card">
+            <div class="flip-face">
+              <img src="assets/images/illust/jpg/illust_emoticon.jpg" alt="카카오톡 일러스트" />
+            </div>
+            <div class="flip-face flip-back">
+              <img src="assets/images/illust/jpg/illust_emoticon_body.jpg" alt="카카오톡 일러스트 상세" />
+            </div>
+          </div>
+        </div>
+        <div class="showcase-info">
+          <div class="sec-tag">3D ROTATING ARTWORK</div>
+          <h3>카카오톡 캐릭터 &amp; 이모티콘 시리즈</h3>
+          <p>깔끔한 벡터 라인과 개성 있는 표정 베리에이션을 적용해 메신저·브랜드 마스코트·유튜브 채널 아트워크로 확장 가능한 캐릭터 디자인입니다. 이미지를 클릭하면 3D 회전하며 뒷면 시트도 볼 수 있습니다.</p>
+          <div class="showcase-actions">
+            <button class="cyber-btn" onclick="toggleFlip('flip-illust')">3D 카드 회전 ↻</button>
+            <button class="cyber-btn purple" onclick="openImageModal(['assets/images/illust/jpg/illust_emoticon.jpg', 'assets/images/illust/jpg/illust_emoticon_body.jpg'], '카카오톡 일러스트 &amp; 이모티콘 디자인', '캐릭터 시트 및 상세 작업 과정')">라이트박스로 보기</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. LANDING PAGE (3D Orbit + Flip Rotation Showcase) -->
+  <section id="landing" class="cyber-section">
+    <div class="section-wrap">
+      <div class="sec-head">
+        <div class="sec-tag">07 // WEB UI &amp; PROMOTION LANDING</div><br />
+        <div class="headline-pill"><h2>LANDING PAGE</h2></div>
+        <p class="sec-sub">드라마 프로젝트 〈CHRIS n DAVE〉 랜딩페이지 UI/UX 디자인 및 웹 구현 작업물입니다.</p>
+      </div>
+      <div class="showcase-hero-card neon-hover">
+        <div class="flip-stage" onclick="toggleFlip('flip-landing')">
+          <div id="flip-landing" class="flip-card">
+            <div class="flip-face">
+              <img src="assets/images/landing/png/landingpage.png" alt="CHRIS n DAVE 랜딩페이지" />
+            </div>
+            <div class="flip-face flip-back">
+              <img src="assets/images/landing/png/landingpage_body.png" alt="CHRIS n DAVE 상세 시안" />
+            </div>
+          </div>
+        </div>
+        <div class="showcase-info">
+          <div class="sec-tag">3D ROTATING PREVIEW</div>
+          <h3>CHRIS n DAVE 드라마 랜딩페이지</h3>
+          <p>작품의 세계관과 무드를 직관적인 스크롤 내러티브로 풀어낸 웹 랜딩페이지입니다. 카드를 클릭하면 3D 회전하며 서브 시안을 확인할 수 있습니다.</p>
+          <div class="showcase-actions">
+            <button class="cyber-btn" onclick="toggleFlip('flip-landing')">3D 카드 회전 ↻</button>
+            <button class="cyber-btn purple" onclick="openImageModal(['assets/images/landing/png/landingpage.png', 'assets/images/landing/png/landingpage_body.png'], 'CHRIS n DAVE 랜딩페이지', '메인 &amp; 상세 시안 미리보기', 'https://zzxy5877.dothome.co.kr/wemakeyourfans/')">라이트박스로 보기</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. ABOUT ME -->
+  <section id="about" class="cyber-section">
+    <div class="section-wrap">
+      <div class="sec-head">
+        <div class="sec-tag">08 // CREATOR PROFILE</div><br />
+        <div class="headline-pill"><h2>ABOUT ME</h2></div>
+        <p class="sec-sub">창의적인 두뇌와 상상력으로 그래픽·영상·웹을 넘나드는 디자이너 제기상입니다.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-profile-card neon-hover">
+          <div>
+            <div class="video-num">IDENTITY // GRAPHIC &amp; MOTION DESIGNER</div>
+            <h3 class="about-name">제기상</h3>
+            <div class="about-eng">KI SANG JAE</div>
+            <p class="video-desc">상상력을 시각적 결과물로 구현하는 데 집중합니다. 상세페이지·배너·일러스트 같은 그래픽 작업부터 프리미어 프로·에프터 이펙트·AI 툴을 결합한 모션 영상, 그리고 직접 웹 퍼블리싱까지 폭넓게 다룹니다.</p>
+            <div class="keyword-chips">
+              <span class="keyword-chip">#상상력</span>
+              <span class="keyword-chip">#완성도</span>
+              <span class="keyword-chip">#디테일</span>
+              <span class="keyword-chip">#창의력</span>
+              <span class="keyword-chip">#대응력</span>
+              <span class="keyword-chip">#집중력</span>
+            </div>
+          </div>
+          <div class="showcase-actions">
+            <a class="cyber-btn" href="https://www.youtube.com/@jindam0" target="_blank">YouTube 채널 바로가기 ↗</a>
+          </div>
+        </div>
+        <div class="about-profile-card neon-hover">
+          <div>
+            <div class="video-num">WORKFLOW &amp; CAPABILITY</div>
+            <h3 class="video-title" style="font-size:24px;">디자인과 모션, AI의 결합</h3>
+            <p class="video-desc">단순히 보기 좋은 이미지에 그치지 않고, 브랜드의 메시지가 사용자의 시선에 정확히 꽂히도록 기획 단계부터 레이아웃·타이포·모션 리듬을 설계합니다. 최근에는 Gemini와 Google Vids 등 생성형 AI 워크플로우를 적극 도입해 제작 속도와 완성도를 동시에 끌어올리고 있습니다.</p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-box"><div class="stat-num">34+</div><div class="stat-lbl">그래픽 &amp; 배너 프로젝트</div></div>
+            <div class="stat-box"><div class="stat-num">100%</div><div class="stat-lbl">기획 · 디자인 · 편집 참여</div></div>
+            <div class="stat-box"><div class="stat-num">8+</div><div class="stat-lbl">Adobe · AI · Web 툴</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. ADOBE 활용한 스킬들 -->
+  <section id="skills" class="cyber-section">
+    <div class="section-wrap">
+      <div class="sec-head">
+        <div class="sec-tag">09 // TECHNICAL STACK</div><br />
+        <div class="headline-pill"><h2>ADOBE &amp; CREATIVE SKILLS</h2></div>
+        <p class="sec-sub">그래픽 디자인부터 영상 모션, 웹 UI 구현까지 실무에 활용하는 핵심 툴 역량입니다.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card neon-hover">
+          <div class="skill-top"><img src="assets/images/icon/png/ps.png" alt="Photoshop" /><div><div class="skill-name">Adobe Photoshop</div><div class="skill-pct">100%</div></div></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="100"></div></div>
+          <p class="skill-desc">보정과 합성을 활용해 브랜드 무드를 살린 상세페이지·배너 비주얼을 제작합니다.</p>
+        </div>
+        <div class="skill-card neon-hover">
+          <div class="skill-top"><img src="assets/images/icon/png/ai.png" alt="Illustrator" /><div><div class="skill-name">Adobe Illustrator</div><div class="skill-pct">100%</div></div></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="100"></div></div>
+          <p class="skill-desc">벡터 그래픽을 활용해 로고·아이콘·캐릭터·인포그래픽을 정교하게 제작합니다.</p>
+        </div>
+        <div class="skill-card neon-hover">
+          <div class="skill-top"><img src="assets/images/icon/png/pr.png" alt="Premiere Pro" /><div><div class="skill-name">Adobe Premiere Pro</div><div class="skill-pct">95%</div></div></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="95"></div></div>
+          <p class="skill-desc">영상의 흐름과 리듬을 살려 플랫폼에 최적화된 트렌디한 콘텐츠를 편집합니다.</p>
+        </div>
+        <div class="skill-card neon-hover">
+          <div class="skill-top"><img src="assets/images/icon/png/ae.png" alt="After Effects" /><div><div class="skill-name">After Effects</div><div class="skill-pct">85%</div></div></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="85"></div></div>
+          <p class="skill-desc">키프레임 애니메이션과 HUD·글로우 이펙트를 활용해 모션그래픽을 제작합니다.</p>
+        </div>
+        <div class="skill-card neon-hover">
+          <div class="skill-top"><img src="assets/images/icon/png/xd.png" alt="Adobe XD" /><div><div class="skill-name">Adobe XD</div><div class="skill-pct">99%</div></div></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="99"></div></div>
+          <p class="skill-desc">사용성과 흐름을 고려해 직관적인 UI/UX 와이어프레임과 인터페이스를 설계합니다.</p>
+        </div>
+        <div class="skill-card neon-hover">
+          <div class="skill-top"><img src="assets/images/icon/png/vs.png" alt="VS Code" /><div><div class="skill-name">Visual Studio Code</div><div class="skill-pct">80%</div></div></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="80"></div></div>
+          <p class="skill-desc">디자인 시안을 구조적이고 유지보수 가능한 반응형 웹 페이지로 직접 구현합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. FOOTER SECTION -->
+  <footer id="footer" class="cyber-footer">
+    <div class="footer-inner">
+      <div>Designed by <img src="assets/images/favicon/png/favicon.png" alt="" style="height:18px; vertical-align:middle; margin:0 4px;" /> <strong style="color:#fff;">KI SANG JAE (제기상)</strong> · All Rights Reserved</div>
+      <a href="#hero" class="top-btn">TOP ↑</a>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="cyber-modal" class="cyber-modal" role="dialog" aria-modal="true">
+    <div class="cyber-modal-dialog">
+      <div class="cyber-modal-head">
+        <div id="modal-title" class="cyber-modal-title"></div>
+        <button class="cyber-modal-close" onclick="closeModal()" aria-label="닫기">✕</button>
+      </div>
+      <div id="modal-body" class="cyber-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/cyber-portfolio.js"></script>
+</body>
+</html>
